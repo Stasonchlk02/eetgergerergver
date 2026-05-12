@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+telegram:
+  bot:
+    username: Bar_interview_bot
+    token: 8677688229:AAFiwsF4Jtug6SK-asGlPqe3SbW_Z2N49jU
+
+logging:
+  level:
+    org.telegram: DEBUG
